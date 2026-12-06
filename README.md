@@ -62,27 +62,37 @@ I work with MongoDB, Express.js, React.js, and Node.js to build full-stack appli
 ## 🚀 My Projects
 ### 🛍️ 1. ShopNest
 A web development project focused on creating a modern shopping experience.
+
 **Technologies:** HTML, CSS, JavaScript
+
 🔗 [View project](https://github.com/shahzadshareef/ShopNest)
 
 ### 📝 2. My Notes App
 A simple application for creating and managing personal notes.
+
 **Technologies:** HTML, CSS, JavaScript
+
 🔗 [View project](https://github.com/shahzadshareef/my-notes-app)
 
 ### 🌡️ 3. Temperature Converter Web Application
 A simple and responsive Temperature Converter Web Application for converting Celsius to Fahrenheit and Fahrenheit to Celsius.
+
 **Technologies:** HTML5, CSS3, JavaScript
+
 🔗 [View Project](https://github.com/shahzadshareef/Temperatureconverter)
 
 ### 4. ⏱️ Stopwatch Web Application
 A simple and responsive Stopwatch Web Application with start, pause, and reset functionality.
+
 **Technologies:** HTML5, CSS3, JavaScript
+
 🔗 [View Project](https://github.com/shahzadshareef/stopwatch)
 
 ### 5. 🔐 Password Generator
 A simple and responsive Password Generator Web Application that creates strong random passwords with a copy-to-clipboard feature.
+
 **Technologies:** HTML5, CSS3, JavaScript
+
 🔗 [View Project](https://github.com/shahzadshareef/PasswordGenerator)
 
 ---
