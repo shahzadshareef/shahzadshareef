@@ -60,24 +60,34 @@ I work with MongoDB, Express.js, React.js, and Node.js to build full-stack appli
 ---
 
 ## 🚀 My Projects
-
-### 🛒 1. Hunger Grocer
-
-A MERN Stack-based social buying platform designed for buying fruits and vegetables.
-
-**Technologies:** MongoDB, Express.js, React.js, Node.js
-
-### 🛍️ 2. ShopNest
-
+### 🛍️ 1. ShopNest
 A web development project focused on creating a modern shopping experience.
-
 **Technologies:** HTML, CSS, JavaScript
+🔗 [View project](https://github.com/shahzadshareef/ShopNest)
 
-### 📝 3. My Notes App
-
+### 📝 2. My Notes App
 A simple application for creating and managing personal notes.
-
 **Technologies:** HTML, CSS, JavaScript
+🔗 [View project](https://github.com/shahzadshareef/my-notes-app)
+
+### 🌡️ 3. Temperature Converter Web Application
+A simple and responsive Temperature Converter Web Application for converting Celsius to Fahrenheit and Fahrenheit to Celsius.
+**Technologies:** HTML5, CSS3, JavaScript
+🔗 [View Project](https://github.com/shahzadshareef/Temperatureconverter)
+
+### 4. ⏱️ Stopwatch Web Application
+A simple and responsive Stopwatch Web Application with start, pause, and reset functionality.
+**Technologies:** HTML5, CSS3, JavaScript
+🔗 [View Project](https://github.com/shahzadshareef/stopwatch)
+
+### 5. 🔐 Password Generator
+A simple and responsive Password Generator Web Application that creates strong random passwords with a copy-to-clipboard feature.
+**Technologies:** HTML5, CSS3, JavaScript
+🔗 [View Project](https://github.com/shahzadshareef/PasswordGenerator)
+
+---
+
+💡 **Explore More:** These are some of my featured projects. You can explore my [GitHub Repositories](https://github.com/shahzadshareef?tab=repositories) to discover more projects and explore my development work.
 
 ---
 
@@ -122,7 +132,7 @@ I'm always interested in connecting with developers, collaborating on projects a
   <a href="https://www.linkedin.com/in/shahzad-shareef-658713259/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:rizwanashafi744@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white"   alt="Email"></a>
+  <a href="mailto:shahzadshareef01@gmail.com"><img src="https://img.shields.io/badge/Email-Reach%20out-D14836?style=for-the-badge&logo=gmail&logoColor=white"   alt="Email"></a>
   <a href="https://github.com/shahzadshareef" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
