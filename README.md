@@ -10,17 +10,15 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate MERN Stack Developer interested in building modern, responsive and user-friendly web applications.
+I'm a MERN Stack Developer who enjoys building websites and turning ideas into real, working applications. I like exploring how things work, solving coding challenges, and creating web experiences that are simple, responsive, and easy to use.
 
-I work with MongoDB, Express.js, React.js and Node.js to develop full-stack web applications.
+I work with MongoDB, Express.js, React.js, and Node.js to build full-stack applications. I'm continuously improving my skills through hands-on projects and learning something new with every project I take on.
 
-I enjoy learning new technologies, solving problems and improving my development skills through practical projects.
-
-- 💻 Interested in Full Stack Web Development
-- 🌱 Currently improving my MERN Stack skills
-- 🚀 Building practical web development projects
-- 🤝 Open to collaboration and development opportunities
-- 🎯 Goal: Become a professional Full Stack Developer
+- 💻 Focused on MERN Stack and Full Stack Development
+- 🌱 Always learning and improving my development skills
+- 🚀 Enjoy building practical web applications
+- 🤝 Open to collaboration and new opportunities
+- 🎯 Working towards becoming a skilled Full Stack Developer
 
 ---
 
